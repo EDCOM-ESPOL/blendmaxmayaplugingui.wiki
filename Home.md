@@ -4,8 +4,8 @@ BlendMaxMaya Plugin GUI es un visor adicional al plugin principal de [BlendMaxMa
 
 ## Características
 
-    Lista los trabajos enviados a renderizar con su nombre, porcentaje de avance, fecha de envío y  botones que le permiten Pausar, Reanudar y Eliminar.
-    Lista los trabajos renderizados con su nombre, fecha de envío, tiempo de renderizado y con 2 botones que le permitirán Guardar y Eliminar.
+* Lista los trabajos enviados a renderizar con su nombre, porcentaje de avance, fecha de envío y  botones que le permiten Pausar, Reanudar y Eliminar.
+* Lista los trabajos renderizados con su nombre, fecha de envío, tiempo de renderizado y con 2 botones que le permitirán Guardar y Eliminar.
 
 ## Sistema Operativo
 
